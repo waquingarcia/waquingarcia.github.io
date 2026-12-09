@@ -11,15 +11,15 @@ setTimeout(hideLoader,1800);
 
 // hero ring tiles
 const spots=[
- [3,6,17,26,-5],[79,5,18,27,4],[2,38,15,24,3],[83,36,15,25,-4],
- [6,70,17,24,4],[77,69,18,25,-3],[24,3,13,19,-3],[63,3,13,19,3],
- [22,76,14,20,3],[64,76,14,20,-3],[14,22,11,17,5],[75,20,11,17,-5]
+ [3.8,17,13.2,1.41,-5],[6.6,68,12.8,1.37,5],[75.3,20.5,13.9,1.38,6],[74,69,12.2,1.4,-5],
+ [24.3,10.5,7.6,1.1,-8],[60.8,12.8,5.9,.89,7],[0.7,46,6.25,.67,-6],[85.8,43,6.6,.7,6],
+ [37.8,82,11.5,2.75,-2],[22.2,81,8,1.35,7],[64.2,81,8,1.44,-7],[42.4,10.5,6.6,1.46,-2]
 ];
 const tilesEl=$("#hero-tiles");
 (window.HERO_TILES||[]).slice(0,12).forEach((src,i)=>{
   const s=spots[i], d=document.createElement("div");
   d.className="tile"; d.dataset.depth=(i%3+1)*7;
-  d.style.cssText=`left:${s[0]}%;top:${s[1]}%;width:${s[2]}%;height:${s[3]}%;transform:rotate(${s[4]}deg)`;
+  d.style.cssText=`left:${s[0]}%;top:${s[1]}%;width:${s[2]}%;aspect-ratio:${s[3]};transform:rotate(${s[4]}deg)`;
   d.innerHTML=`<img src="${src}" alt="" loading="${i<4?"eager":"lazy"}">`;
   tilesEl.appendChild(d);
 });
@@ -36,7 +36,8 @@ const CLIENTS=[
  ["STEMCELLE","assets/images/clients/stemcelle.svg",""]
 ];
 $("#client-list").innerHTML=CLIENTS.map(c=>`<li>${c[1]?`<img src="${c[1]}" alt="">`:""}<span>${c[0]}${c[2]?`<small>${c[2]}</small>`:""}</span></li>`).join("");
-const railItems=CLIENTS.map(c=>`<span class="rail-item">${c[1]?`<img src="${c[1]}" alt="">`:""}${c[0]}</span>`).join("");
+const PLACES=["Live · ocwd.gov.ph","Ottawa, Canada","Ottawa, Canada","Ottawa, Canada","Singapore","Live · 1,326 listings","Singapore","Singapore"];
+const railItems=CLIENTS.map((c,i)=>`<span class="rail-item">${c[1]?`<img src="${c[1]}" alt="">`:""}<span>${c[0]}<small>${PLACES[i]}</small></span></span>`).join("");
 $("#rail-track").innerHTML=railItems+railItems;
 
 // featured work
@@ -117,13 +118,16 @@ function setMode(supportMode){
   $("#mode-design").classList.toggle("active",!supportMode);
   $("#mode-support").classList.toggle("active",supportMode);
   support.hidden=!supportMode;
-  $("#hero-headline").textContent=supportMode?"Customer support with design sense.":"I design websites, interfaces, and materials people use.";
-  $("#hero-sub").textContent=supportMode?"9 months BPO, August 2024 to May 2025. Teleperformance T-Mobile billing, tech support, and sales, then SupportZebra on Swyft Filings.":"UI/UX and graphic designer with shipped work across government, Singapore, and Canada. Google UX Design Certificate, completed November 25, 2026.";
+  $("#hero-headline").innerHTML=supportMode?"Customer support with design sense.":"I design websites, interfaces,<br>and materials people use<span class=\"dot\"></span>";
+  $("#hero-sub").textContent=supportMode?"9 months BPO, August 2024 to May 2025. Teleperformance T-Mobile billing, tech support, and sales, then SupportZebra on Swyft Filings.":"I'm Waquin Garcia, a UI/UX and web designer based in the Philippines. I design and build the work myself, and it is live for clients in Canada, Singapore, and the Philippines.";
   if(supportMode)support.scrollIntoView({behavior:reduced?"auto":"smooth"});
 }
 $("#mode-design").onclick=()=>setMode(false);
 $("#mode-support").onclick=()=>setMode(true);
 
+$("#dark-toggle").onclick=()=>document.body.classList.toggle("dark");
+const SHIRTS=["techfest-2023-black","techfest-2023-white","btled-wolf","red-hair-pirates","alumni-2023-green","toxic-black","toxic-pink"];
+const sg=$("#shirt-grid"); if(sg) sg.innerHTML=SHIRTS.map(s=>`<img src="assets/images/tshirts/${s}.webp" alt="T-shirt design ${s}" loading="lazy">`).join("");
 // calm mode
 $("#calm-toggle").onclick=e=>{
   const on=document.body.classList.toggle("calm");
@@ -149,11 +153,15 @@ function onScroll(){
     const r=track.getBoundingClientRect();
     const total=track.offsetHeight-innerHeight;
     const p=Math.min(1,Math.max(0,-r.top/Math.max(total,1)));
-    const scale=.55+.45*p;
-    const x=innerWidth<700?0:(1-p)*180;
-    const y=(1-p)*120;
+const ease=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+    const slot=$(".about-photo-slot"), stage=$(".about-stage");
+    let sx=220,sy=190;
+    if(slot&&stage){const sr=slot.getBoundingClientRect(),gr=stage.getBoundingClientRect();sx=sr.left-gr.left;sy=sr.top-gr.top;}
+    const ex=0,ey=0;
+    const x=sx+(ex-sx)*ease, y=sy+(ey-sy)*ease;
+    const scale=.42+.58*ease;
     photo.style.transform=`translate(${x}px,${y}px) scale(${scale})`;
-    photo.style.opacity=String(.35+.65*p);
+    photo.style.opacity="1";
   }
 }
 addEventListener("scroll",onScroll,{passive:true});
