@@ -1,0 +1,141 @@
+Images left embedded
+====================
+Total: 15 occurrences. No uncertain replacements were made.
+
+Image 5 | original line 880 | SHA256 61d397801081ece683ecfa2b39b83bdb66fb33221d9b74917047857c705f0c18
+No sufficiently similar asset with identical dimensions
+[data omitted]" alt="OCWD HR System dashboard" /></div>
+  <div class="float-img fi-5" data-depth="30" style="--ambient:0px"><img src=" [EMBEDDED IMAGE] " alt="Oroquieta City Plaza Kiosk silhouette, traced from a photo into vector" /></div>
+  <div class="float-img fi-6" data-depth="36" style="--ambient:0px"><img src="data:image/webp;base64,[data omitted]
+
+Image 13 | original line 926 | SHA256 09d15179d853d9ad467f6a1c4867eb726da0f8271be05bdcb62db311b1de15c0
+Ambiguous perceptual match; no file chosen
+>
+
+<!-- TRUST BAR, LOGO PROOF RAIL -->
+<section class="proof-rail only-design reveal" aria-label="Client logos and portfolio proof points">
+  <div class="rail-inner">
+    <a class="rail-stat" href="#clients">
+      <b><span class="rail-num">8</span> clients</b>
+      <small>Canada, Singapore, Philippines</small>
+    </a>
+    <div class="rail-viewport">
+      <div class="rail-track">
+        <div class="rail-set">
+          <a class="rail-item" href="https://ocwd.gov.ph" target="_blank" rel="noopener">
+            <span class="rail-plate"><img src=" [EMBEDDED IMAGE] " alt="" /></span>
+            <span class="rail-name"><strong>OCWD</strong><small><span class="rail-live">Live</span> · ocwd.gov.ph <span aria-hidden="true">↗</span></small></span>
+          </a>
+          <a class="rail-item" href="#clients">
+            <span class="rail-plate"><img src="data:image/png;base64,[data omitted]
+
+Image 17 | original line 942 | SHA256 cef6e295c33e38812075910cebdbe6d37aae1c0a29e1fc5e626d848d91b62041
+Ambiguous perceptual match; no file chosen
+[data omitted]" alt="" /></span>
+            <span class="rail-name"><strong>Ottawa Piano Mover</strong><small>Ottawa, Canada</small></span>
+          </a>
+          <a class="rail-item" href="#clients">
+            <span class="rail-plate"><img class="logo-kozi" src=" [EMBEDDED IMAGE] " alt="" /></span>
+            <span class="rail-name"><strong>kozi.sg</strong><small>Singapore</small></span>
+          </a>
+          <a class="rail-item" href="https://propertya-z.com.sg" target="_blank" rel="noopener">
+            <span class="rail-plate"><img src="data:image/png;base64,[data omitted]
+
+Image 20 | original line 979 | SHA256 09d15179d853d9ad467f6a1c4867eb726da0f8271be05bdcb62db311b1de15c0
+Ambiguous perceptual match; no file chosen
+l">
+      <div class="eyebrow">Clients</div>
+      <h2 class="sec-title">The people who trust me with their brands</h2>
+      <p class="sec-sub">Eight clients across three countries: moving companies, a property portal, a water district, wellness and commerce brands. Some are live today, some are redesigns and past engagements. Each one is real work for a real client.</p>
+    </div>
+    <div class="clients-viewport reveal">
+      <div class="clients-track" id="clientsTrack">
+        <article class="client-card">
+          <div class="client-logo"><img src=" [EMBEDDED IMAGE] " alt="Oroquieta City Water District logo" /></div>
+          <h3 class="name-long">Oroquieta City Water District</h3><p>Government water district · Oroquieta City, Philippines</p>
+        </article>
+        <article class="client-card">
+          <div class="client-logo"><img src="data:image/png;base64,[data omitted]
+
+Image 24 | original line 995 | SHA256 cef6e295c33e38812075910cebdbe6d37aae1c0a29e1fc5e626d848d91b62041
+Ambiguous perceptual match; no file chosen
+[data omitted]" alt="Ottawa Piano Mover logo" style="max-height:92px" /></div>
+          <h3>Ottawa Piano Mover</h3><p>Specialist piano moving · Ottawa, Canada</p>
+        </article>
+        <article class="client-card">
+          <div class="client-logo"><img class="pad" src=" [EMBEDDED IMAGE] " alt="kozi logo" style="max-height:72px" /></div>
+          <h3>kozi.sg</h3><p>Shopify store, front &amp; back end · Singapore</p>
+        </article>
+        <article class="client-card">
+          <div class="client-logo"><img src="data:image/png;base64,[data omitted]
+
+Image 30 | original line 1042 | SHA256 37963a8e61f267518756541396910e00b4c4cf332163184dd1b03d220e5e0d7a
+Ambiguous perceptual match; no file chosen
+[data omitted]" alt="OCWD HR System dashboard showing 84 employees" /></div>
+        <div class="case-detail"><img src=" [EMBEDDED IMAGE] " alt="OCWD HR System login screen" /></div>
+      </div>
+      <h3>OCWD HR System</h3>
+      <p>I designed this HR system for the Oroquieta City Water District and shipped it as a Flutter web app: employee records, payroll, leave and compliance for 84 employees, used by the office every day. It's an internal system, so there's no public link.</p>
+      <p class="case-think"><b>The thinking:</b> o
+
+Image 32 | original line 1054 | SHA256 e1d91d84d71fee7160c9771ec4e8f01d91c3bb8cfec42c9a5fa061cedbd00470
+No sufficiently similar asset with identical dimensions
+[data omitted]" alt="OCWD website homepage, 'Good water brings good life!' over a teal wave" /></div>
+        <div class="case-detail"><img src=" [EMBEDDED IMAGE] " alt="OCWD homepage wave detail with the Apply for New Water Connection button" /></div>
+      </div>
+      <h3>OCWD Website</h3>
+      <p>The public face of the same water district, the official website of the Oroquieta City Water District, designed to my vision. The homepage is immaculately clean: one headline, one clear action, and a wave that isn't a static graphic. On the live site, it actua
+
+Image 39 | original line 1166 | SHA256 2fcb2f76f5eadd0aa75858d7c6dac86e831c295592d9f8b3c26a1ca0b674bf00
+No sufficiently similar asset with identical dimensions
+mance, 6 months</span>
+        <span>Swyft Filings · SupportZebra, 3 months</span>
+        <span>SITE President · USTP Oroquieta, 2022–2023</span>
+        <span>Billing, Technical Support &amp; Sales</span>
+        <span>Business Filings &amp; CRM Updates</span>
+        <span>Payments, Refunds &amp; Follow-ups</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREDENTIAL -->
+  <div class="cred-wrap reveal">
+    <article class="cert-card">
+      <div class="cert-img"><img src=" [EMBEDDED IMAGE] " alt="Google UX Design Professional Certificate awarded to Waquin Garcia, November 25, 2026" loading="lazy" /></div>
+      <div class="cert-body">
+        <h3>Google UX Design Professional Certificate<span class="dot">.</span></h3>
+        <p class="cert-meta">Coursera, November 2026, 8 courses</p>
+        <a class="cert-verify" href="https://coursera.org/verify/professional-cert/T4LZZDWPK77F" ta
+
+Image 65 | original line 2109 | SHA256 37963a8e61f267518756541396910e00b4c4cf332163184dd1b03d220e5e0d7a
+Ambiguous perceptual match; no file chosen
+[data omitted]",desc:"An HR system for the Oroquieta City Water District, designed by me and shipped as a Flutter web app: employee records, payroll, leave and compliance for 84 employees, used by the office every day.",gallery:[[" [EMBEDDED IMAGE] ","Login screen"]],note:"Internal system, so there is no public link. Directory views with real employee details are not shown publicly."},
+    {slug:"ocwd-website",title:"OCWD Website",cats:["web"],meta:"Government website · Oroquieta City · Live",cover:"data:image/webp;base64,[data omitted]
+
+Image 81 | original line 2115 | SHA256 a17b05a3bed88e5d6644c8474ac6085b242c457b251b0bdd11e6b61be91691f1
+No sufficiently similar asset with identical dimensions
+[data omitted]","Notifications and updates"]],note:"The set was never posted because the app was archived for the time being."},
+    {slug:"ocwd-logo",title:"OCWD Logo Revamp",cats:["logos","vector"],meta:"Logo revamp · OCWD · Now the official logo",cover:" [EMBEDDED IMAGE] ",desc:"The district seal had become tiny, faded and pixelated. I rebuilt the existing identity at high resolution, preserving its circular seal, ring of joined hands, green district name, 2009 founding year and photo collage, and brought back the mountain and lake, river, city buildings, plaza kiosk, faucet and flowing water, pipe wrench and squid in clear colour.",gallery:[["data:image/webp;base
+
+Image 85 | original line 2116 | SHA256 c71e2b1c8f70331227c612050921e97faab302b0e28caf6a9cb718910febe56b
+No sufficiently similar asset with identical dimensions
+[data omitted]","The reference photograph, Rizal Street, Oroquieta City"],[" [EMBEDDED IMAGE] ","The finished silhouette"]],note:"Photo-to-vector recreation: the subject is a real public landmark, traced by hand into vector."},
+    {slug:"congrats",title:"Congratulations Banners",cats:["congrats","posters"],meta:"Tarpaulin banners · 2023–2026",cover:"data:image/webp;base64,[data omitted]
+
+Image 97 | original line 2121 | SHA256 c972784f531f19d982d77152110c507a58d1145ef75502f0d03d699bcb48a0a0
+No sufficiently similar asset with identical dimensions
+[data omitted]","Ottawa Piano Mover logo"]],note:"The firm's live site is ottawapianomover.com."},
+    {slug:"homeconnect",title:"HomeConnect+",cats:["web","documents","certificates","presentations"],meta:"Capstone IoT system · USTP Oroquieta · 2024",cover:" [EMBEDDED IMAGE] ",desc:"My BSIT capstone, built with team Hyper Synergy: an IoT home automation system with a mobile app and a printed user manual. It won Best in Oral Presentation at the 2024 research colloquium. My part covered the app experience, the manual, and the presentation materials.",gallery:[["data:image/webp;base64,[data omitted]
+
+Image 98 | original line 2121 | SHA256 5e74be18a0cb6f4d1b8499ce7fb4b619b32e5141c3e3b989c7a913b725f7b8a2
+Ambiguous perceptual match; no file chosen
+[data omitted]",desc:"My BSIT capstone, built with team Hyper Synergy: an IoT home automation system with a mobile app and a printed user manual. It won Best in Oral Presentation at the 2024 research colloquium. My part covered the app experience, the manual, and the presentation materials.",gallery:[[" [EMBEDDED IMAGE] ","User manual cover"],["data:image/webp;base64,[data omitted]
+
+Image 114 | original line 2126 | SHA256 5e8d72e60492f39da710f4df9d86dad97d01d73078c3e7abdee8cb64a9fe0836
+No sufficiently similar asset with identical dimensions
+[data omitted]","USG cover photo"]],note:"Work began during my 2021–2022 term as I.T. Department Governor; the new logo launched in 2023."},
+    {slug:"site-revival",title:"SITE Logo Revival",cats:["logos","social"],meta:"Student organization identity · USTP Oroquieta",cover:" [EMBEDDED IMAGE] ",desc:"As SITE president, my first move was reviving the organization's logo. The old one was chrome, bevels and drop shadows. I redrew it flat and clean: same circuit-board idea, same blue, nothing fighting for attention. The system then carried into the Facebook cover photo and the organization's document format. This is where my taste shifted toward minimal and clean.",gallery:[["data:image/we
+
+Image 135 | original line 2135 | SHA256 fe45f77e295779a19784a3354bbb119966d8b59d057e53ab3b99e0d456e7bea3
+No sufficiently similar asset with identical dimensions
+[data omitted]",desc:"From 2021, the year I started: my programmer friend and I were both still learning our skills, so we teamed up. I designed a fastfood website, he coded it. The full flow, from the home page through the menus to orders, checkout and receipt, plus a BnF monogram built from a burger: bun, fries, patty, onion, tomato. The rough edges are obvious now, and that is exactly why it stays in.",gallery:[[" [EMBEDDED IMAGE] ","BnF logo, a monogram built from a burger"],["data:image/webp;base64,[data omitted]
