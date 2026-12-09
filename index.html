@@ -19,7 +19,7 @@
       <button id="mode-design" class="active" type="button">Design</button>
       <button id="mode-support" type="button">Support</button>
     </div>
-    <button id="dark-toggle" type="button" aria-label="Toggle dark mode">☀</button><button id="calm-toggle" type="button" aria-pressed="false">Calm</button><a class="nav-contact" href="#contact">Contact</a>
+    <button id="dark-toggle" type="button" aria-label="Switch to dark mode">☀</button><button id="calm-toggle" type="button" aria-pressed="false" aria-label="Calm mode, stills motion">Calm</button><a class="nav-contact" href="mailto:waquingarcia@gmail.com">Contact</a>
   </div>
   <div class="nav-progress" aria-hidden="true"><span id="nav-progress-bar"></span></div>
 </header>
@@ -28,15 +28,15 @@
 <section class="hero" id="hero" aria-label="Introduction">
   <div class="hero-tiles" id="hero-tiles" aria-hidden="true"></div>
   <div class="hero-copy">
-    <p class="eyebrow reveal">UI/UX &amp; WEB DESIGNER</p>
+    <p class="eyebrow reveal" id="hero-eyebrow"><span class="dot"></span> UI/UX &amp; WEB DESIGNER</p>
     <h1 class="reveal" id="hero-headline">I design websites, interfaces,<br>and materials people use<span class="dot"></span></h1>
     <p class="hero-sub reveal" id="hero-sub">I'm Waquin Garcia, a UI/UX and web designer based in the Philippines. I design and build the work myself, and it is live for clients in Canada, Singapore, and the Philippines.</p>
     <div class="hero-cta reveal">
-      <a class="btn primary" href="#work">See the proof below</a>
-      <a class="btn" href="mailto:waquingarcia@gmail.com">Start with one email</a>
+      <a class="btn primary" id="hero-cta-1" href="#work">See the proof below</a>
+      <a class="btn" id="hero-cta-2" href="#contact">Start with one email</a>
     </div>
   </div>
-<span class="hero-corner left">Philippines</span><span class="hero-corner right">© 2026</span>
+<span class="hero-corner left"><span class="dot"></span> Philippines</span><span class="hero-corner right">© 2026</span>
 </section>
 
 <section class="proof-rail" aria-label="Proof">
@@ -47,66 +47,94 @@
 
 <section class="clients section" id="clients">
   <p class="eyebrow reveal">Clients</p><h2 class="reveal">The people who trust me with their brands</h2>
-  <p class="section-sub reveal">Current and past clients. Ardie's Movers and Property Inspection Network are past clients.</p>
+  <p class="section-sub reveal">Eight clients across three countries, live work, redesigns, and past engagements. Ardie's Movers and Property Inspection Network are past clients.</p>
+  <div class="client-controls"><button type="button" id="client-prev" aria-label="Previous clients">‹</button><button type="button" id="client-next" aria-label="Next clients">›</button></div>
   <ul class="client-list" id="client-list"></ul>
 </section>
 
 <section class="work section" id="work">
-  <p class="eyebrow reveal">Work · 05</p><h2 class="reveal">Featured work</h2>
+  <p class="eyebrow reveal">Work (05)</p><h2 class="reveal">Featured work</h2>
   <div id="work-list"></div>
 </section>
 
-<section class="map section" id="map"><p class="eyebrow reveal">Map</p><h2 class="reveal">Where my clients are</h2><div class="map-grid"><article class="card reveal"><h3>Canada</h3><p>Ottawa clients and past client work.</p></article><article class="card reveal"><h3>Philippines</h3><p>Oroquieta City Water District and local work.</p></article><article class="card reveal"><h3>Singapore</h3><p>PropertyA-Z, kozi.sg, The Red Dot, and STEMCELLE.</p></article></div></section>
+<section class="map section" id="map">
+  <p class="eyebrow reveal">Worldwide</p><h2 class="reveal">Where my clients are</h2>
+  <p class="section-sub reveal">I work from Oroquieta City. My clients sit on three pins. Tap a pin.</p>
+  <div class="map-wrap reveal">
+    <div class="map-pins" role="group" aria-label="Client locations">
+      <button type="button" data-place="canada">Canada</button>
+      <button type="button" data-place="philippines">Philippines</button>
+      <button type="button" data-place="singapore" class="active">Singapore</button>
+    </div>
+    <div class="map-panel" id="map-panel"></div>
+  </div>
+</section>
 
 <section class="about" id="about">
   <div class="about-track">
     <div class="about-stage">
       <div class="about-photo-wrap"><img id="about-photo" src="assets/images/about/portrait.webp" alt="Portrait of Waquin Garcia"></div>
       <h2 class="about-headline"><span>I am</span> <span class="about-photo-slot" aria-hidden="true"></span> <span>Waquin Garcia</span></h2>
-      <p class="about-tagline">Not just a simple designer.</p><div class="about-body">
-        <p>I design interfaces and build the work myself. My work is live across government, Singapore, and Canada. At Oroquieta City Water District I handle the website and Facebook page, logos, certificates, plaques, banners, advisories, announcements, presentations, data charts, software, Microsoft 365 administration, and tech support.</p>
+      <p class="about-tagline">Not just a simple designer.</p>
+      <div class="about-body">
+        <p>I design interfaces and build the work myself. My work is live across government, Singapore, and Canada, from a Singapore property portal to a daily-use HR system in the Philippines and Ottawa websites. At Oroquieta City Water District I handle the website and Facebook page, logos, certificates, plaques, banners, advisories, announcements, presentations, data charts, software, Microsoft 365 administration, and tech support.</p>
         <p>BSIT cum laude, USTP Oroquieta, class of 2024. Google UX Design Certificate completed November 25, 2026. SITE President, 2022 to 2023.</p>
+        <ul class="fact-pills">
+          <li>BSIT · Cum Laude · USTP Oroquieta, 2024</li><li>SITE President · 2022–2023</li><li>Google UX Design Certificate · Nov 25, 2026</li><li>Photo-to-vector recreation</li><li>Clients in Canada · Singapore · Philippines</li>
+        </ul>
         <div class="cert-card">
           <strong>Google UX Design Professional Certificate</strong>
-          <span>Completed November 25, 2026, all 8 courses.</span>
+          <span>Coursera, November 2026, 8 courses. Completed November 25, 2026.</span>
           <a href="https://coursera.org/verify/professional-cert/T4LZZDWPK77F" target="_blank" rel="noopener">Verify credential</a>
         </div>
-        <ul class="fact-pills">
-          <li>BSIT Cum Laude</li><li>SITE President</li><li>Google UX Certificate</li><li>Photo-to-vector recreation</li><li>Clients in Canada · Singapore · Philippines</li>
-        </ul>
       </div>
     </div>
   </div>
 </section>
 
 <section class="support section" id="support" hidden>
-  <h2>Support experience</h2>
+  <p class="eyebrow">Customer Service &amp; BPO Experience</p>
+  <h2>Experience (04)</h2>
   <p class="section-sub">9 months total in BPO, August 2024 to May 2025.</p>
   <div class="cards">
-    <article class="card reveal"><h3>Teleperformance, T-Mobile</h3><p>Customer service representative for billing, tech support, and sales. 6 months.</p></article>
-    <article class="card reveal"><h3>SupportZebra, Swyft Filings</h3><p>Tracking and filing business documents to each state, CRM updates, payments and refunds, and customer follow-ups. 3 months.</p></article>
-    <article class="card reveal"><h3>Oroquieta City Water District</h3><p>IT support, Microsoft 365 administration, website and Facebook page, design materials, and HR system development.</p></article>
+    <article class="card reveal"><h3>Teleperformance, T-Mobile</h3><p>Customer service representative for billing, technical support, and sales. 6 months.</p></article>
+    <article class="card reveal"><h3>SupportZebra, Swyft Filings</h3><p>Tracking and filing business documents to each state, CRM updates, payments and refunds, and customer follow-ups on documents and late payments. 3 months.</p></article>
+    <article class="card reveal"><h3>Oroquieta City Water District</h3><p>IT support, Microsoft 365 administration, website and Facebook page, design materials, data charts, and HR system development.</p></article>
+    <article class="card reveal"><h3>SITE President, 2022–2023</h3><p>Ran documents, events including Tech Fest 2023, banners, flyers, and invitations for the BSIT student organization.</p></article>
   </div>
+</section>
+
+<section class="brandprint section" id="brand-print">
+  <p class="eyebrow reveal">Brand &amp; print</p><h2 class="reveal">Logos, print, and email around the websites</h2>
+  <h3 class="subhead reveal">Logos</h3>
+  <div class="logo-grid reveal" id="logo-grid"></div>
+  <h3 class="subhead reveal">Print</h3>
+  <div class="print-grid reveal" id="print-grid"></div>
+  <h3 class="subhead reveal">Email, Property Inspection Network partner campaign</h3>
+  <div class="print-grid reveal" id="email-grid"></div>
+</section>
+
+<section class="tshirts section" id="tshirts">
+  <p class="eyebrow reveal">T-Shirt Designs</p><h2 class="reveal">Shirts people actually wore</h2>
+  <p class="section-sub reveal">Some shirts are inspired by existing designs clients liked, repurposed and adapted.</p>
+  <div class="shirt-grid" id="shirt-grid"></div>
 </section>
 
 <section class="process section" id="process">
   <p class="eyebrow reveal">How I work</p><h2 class="reveal">One person, the whole way through</h2>
   <ol class="process-list">
-    <li class="reveal"><strong>01 Understand</strong><span>Who uses it, and what has to work.</span></li>
-    <li class="reveal"><strong>02 Plan</strong><span>Structure and message first, then look.</span></li>
-    <li class="reveal"><strong>03 Design</strong><span>Layout, type, and imagery with a clear hierarchy.</span></li>
-    <li class="reveal"><strong>04 Build</strong><span>Clean files, responsive pages, print-ready output.</span></li>
-    <li class="reveal"><strong>05 Launch &amp; support</strong><span>Verify on real screens and fix what people hit.</span></li>
+    <li class="reveal"><strong>01 Understand</strong><span>Business need, users, and obstacles.</span></li>
+    <li class="reveal"><strong>02 Plan</strong><span>Strategy, pages, structure, and content.</span></li>
+    <li class="reveal"><strong>03 Design</strong><span>Layout, type, colour, and real content.</span></li>
+    <li class="reveal"><strong>04 Build</strong><span>Site, system, or print file ready to ship.</span></li>
+    <li class="reveal"><strong>05 Launch &amp; support</strong><span>Published, checked on real screens, kept running.</span></li>
   </ol>
 </section>
 
 <section class="services section" id="services">
   <p class="eyebrow reveal">What I do</p><h2 class="reveal">Hire me for the outcome</h2>
-  <div class="cards">
-    <article class="card reveal"><h3>A website that brings in work</h3><p>Websites and landing pages with clear offers, proof, and one clear contact path.</p></article>
-    <article class="card reveal"><h3>A system your team can use every day</h3><p>Interfaces for internal tools, records, leave, attendance, and documents.</p></article>
-    <article class="card reveal"><h3>Everyday materials that stay on brand</h3><p>Posters, banners, certificates, programmes, social posts, logos, and photo-to-vector recreation.</p></article>
-  </div>
+  <p class="section-sub reveal">One designer, from first question to live result.</p>
+  <div class="cards" id="service-cards"></div>
 </section>
 
 <section class="projects section" id="projects">
@@ -117,21 +145,32 @@
 </section>
 
 <section class="contact section" id="contact">
-  <h2 class="reveal">I'm looking for my next UI/UX &amp; web design role<span class="dot"></span></h2>
-  <p class="reveal">One clear path. Email me about the role or project.</p>
+  <p class="contact-brand reveal">waquingarcia<span class="dot"></span></p>
+  <h2 class="reveal">Websites, interfaces, and everyday materials that people actually use.</h2>
+  <p class="reveal">I'm looking for my next UI/UX &amp; web design role. One clear path, one email.</p>
   <a class="btn primary big reveal" href="mailto:waquingarcia@gmail.com">waquingarcia@gmail.com</a>
+  <p class="reveal contact-meta">Based in Oroquieta City, Philippines · Working with clients worldwide</p>
 </section>
 </main>
-<footer><span>waquingarcia<span class="dot"></span></span><span>Oroquieta, Philippines</span></footer>
+<footer>
+  <div><span class="brand">waquingarcia<span class="dot"></span></span><p>Live websites and apps for clients in Canada, Singapore, and the Philippines.</p><button type="button" id="calm-footer">Calm mode</button></div>
+  <nav aria-label="Pages"><strong>Pages</strong><a href="#work">Work</a><a href="#clients">Clients</a><a href="#about">About</a><a href="#projects">Projects</a></nav>
+  <nav aria-label="Connect"><strong>Connect</strong><a href="https://github.com/waquingarcia" target="_blank" rel="noopener">GitHub</a><a href="mailto:waquingarcia@gmail.com">Email</a><a href="https://waquingarcia.com">waquingarcia.com</a></nav>
+  <nav aria-label="Clients"><strong>Clients</strong><span>Ardie's Movers</span><span>Ottawa Piano Mover</span><span>PropertyA-Z</span></nav>
+  <p class="footer-meta">© 2026 Waquin Garcia · Oroquieta City, Philippines</p>
+</footer>
 
 <div class="modal" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
   <div class="modal-backdrop" data-close></div>
   <div class="modal-panel">
     <button class="modal-close" type="button" data-close aria-label="Close project">×</button>
+    <button class="modal-back" type="button" data-close>← All projects</button>
     <h3 id="modal-title"></h3>
     <p class="modal-cats" id="modal-cats"></p>
+    <h4>The thinking behind it</h4>
     <p id="modal-desc"></p>
     <div class="modal-images" id="modal-images"></div>
+    <div class="modal-nav"><button type="button" id="modal-prev">‹ Previous project</button><button type="button" id="modal-next">Next project ›</button></div>
   </div>
 </div>
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
